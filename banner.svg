@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <style>
+      .name{font:700 64px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#e6edf3}
+      .tag{font:400 24px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#8b949e}
+      .chip{font:600 16px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#c9d1d9}
+      .mono{font:500 18px Consolas,'SFMono-Regular','Liberation Mono',monospace;fill:#06b6d4}
+      .cursor{animation:blink 1s steps(1) infinite}
+      .fade{opacity:0;animation:in 1s ease forwards}
+      .d1{animation-delay:.1s}.d2{animation-delay:.4s}.d3{animation-delay:.7s}
+      .spin{transform-origin:1010px 160px;animation:spin 30s linear infinite}
+      @keyframes blink{50%{opacity:0}}
+      @keyframes in{to{opacity:1}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+
+  <!-- right-side decoration -->
+  <circle cx="1010" cy="160" r="112" fill="none" stroke="url(#accent)" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1010" cy="160" r="80" fill="none" stroke="url(#accent)" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="6 10" class="spin"/>
+  <circle cx="1010" cy="160" r="46" fill="url(#accent)" fill-opacity="0.15"/>
+  <circle cx="1010" cy="160" r="8" fill="url(#accent)"/>
+
+  <!-- text -->
+  <text x="60" y="64" class="mono fade d1">~ $ whoami<tspan class="cursor"> ▌</tspan></text>
+  <rect x="60" y="92" width="6" height="96" rx="3" fill="url(#accent)" class="fade d2"/>
+  <text x="84" y="150" class="name fade d2">Swastik Kaushal</text>
+  <text x="86" y="186" class="tag fade d2">CS undergrad · building AI products end to end</text>
+
+  <!-- chips -->
+  <g class="fade d3">
+    <rect x="60"  y="222" width="86"  height="36" rx="18" fill="#21262d" stroke="#30363d"/><text x="76"  y="246" class="chip">Python</text>
+    <rect x="158" y="222" width="95"  height="36" rx="18" fill="#21262d" stroke="#30363d"/><text x="174" y="246" class="chip">FastAPI</text>
+    <rect x="265" y="222" width="95"  height="36" rx="18" fill="#21262d" stroke="#30363d"/><text x="281" y="246" class="chip">Next.js</text>
+    <rect x="372" y="222" width="122" height="36" rx="18" fill="#21262d" stroke="#30363d"/><text x="388" y="246" class="chip">TensorFlow</text>
+    <rect x="506" y="222" width="86"  height="36" rx="18" fill="#21262d" stroke="#30363d"/><text x="522" y="246" class="chip">Docker</text>
+    <rect x="604" y="222" width="77"  height="36" rx="18" fill="#21262d" stroke="#30363d"/><text x="620" y="246" class="chip">Linux</text>
+  </g>
+</svg>
