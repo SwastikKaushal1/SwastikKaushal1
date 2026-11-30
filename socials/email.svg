@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="64" viewBox="0 0 230 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <style>
+      .t{font:600 19px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#e6edf3}
+      .a{font:500 16px Consolas,'SFMono-Regular',monospace;fill:#06b6d4}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="228" height="62" rx="14" fill="url(#bg)" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="1" y="1" width="228" height="62" rx="14" fill="url(#grid)"/>
+  <image x="14" y="14" width="36" height="36" href="data:image/svg+xml;base64,CiAgPHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiPgogICAgCiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgMCkiPgogICAgICAgICAgPHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiByeD0iNjAiIGZpbGw9IiMyNDI5MzgiLz4KPHBhdGggZD0iTTQxLjYzNjQgMjAzLjAyOEg3My40NTQ1VjEyNS43NTVMMjggOTEuNjY0NlYxODkuMzkyQzI4IDE5Ni45MzcgMzQuMTEzNiAyMDMuMDI4IDQxLjYzNjQgMjAzLjAyOFoiIGZpbGw9IiM0Mjg1RjQiLz4KPHBhdGggZD0iTTE4Mi41NDUgMjAzLjAyOEgyMTQuMzY0QzIyMS45MDkgMjAzLjAyOCAyMjggMTk2LjkxNSAyMjggMTg5LjM5MlY5MS42NjQ2TDE4Mi41NDUgMTI1Ljc1NSIgZmlsbD0iIzM0QTg1MyIvPgo8cGF0aCBkPSJNMTgyLjU0NSA2Ni42NjQzVjEyNS43NTVMMjI4IDkxLjY2NDNWNzMuNDgyNUMyMjggNTYuNjE4OSAyMDguNzUgNDcuMDA1MiAxOTUuMjczIDU3LjExODkiIGZpbGw9IiNGQkJDMDQiLz4KPHBhdGggZD0iTTczLjQ1NDUgMTI1Ljc1NVY2Ni42NjQ2TDEyOCAxMDcuNTc0TDE4Mi41NDUgNjYuNjY0NlYxMjUuNzU1TDEyOCAxNjYuNjY1IiBmaWxsPSIjRUE0MzM1Ii8+CjxwYXRoIGQ9Ik0yOCA3My40ODI1VjkxLjY2NDNMNzMuNDU0NSAxMjUuNzU1VjY2LjY2NDNMNjAuNzI3MyA1Ny4xMTg5QzQ3LjIyNzMgNDcuMDA1MiAyOCA1Ni42MTg5IDI4IDczLjQ4MjVaIiBmaWxsPSIjQzUyMjFGIi8+Cjwvc3ZnPgoKICAgICAgICA8L2c+CiAgICAgICAgCiAgPC9zdmc+CiAg"/>
+  <text x="64" y="39" class="t">Email</text>
+  <text x="200" y="39" class="a">&#8599;</text>
+</svg>

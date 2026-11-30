@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="64" viewBox="0 0 230 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <style>
+      .t{font:600 19px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#e6edf3}
+      .a{font:500 16px Consolas,'SFMono-Regular',monospace;fill:#06b6d4}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="228" height="62" rx="14" fill="url(#bg)" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="1" y="1" width="228" height="62" rx="14" fill="url(#grid)"/>
+  <image x="14" y="14" width="36" height="36" href="data:image/svg+xml;base64,CiAgPHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiPgogICAgCiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgMCkiPgogICAgICAgICAgPHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiByeD0iNjAiIGZpbGw9IndoaXRlIi8+CjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiByeD0iNjAiIGZpbGw9IiMxRDlCRjAiLz4KPHBhdGggZD0iTTE5OS41NzIgOTEuNDExNEMxOTkuNjgyIDkyLjk5ODMgMTk5LjY4MiA5NC41ODUxIDE5OS42ODIgOTYuMTg2NkMxOTkuNjgyIDE0NC45ODQgMTYyLjUzNCAyMDEuMjYyIDk0LjYwNyAyMDEuMjYyVjIwMS4yMzJDNzQuNTQxMSAyMDEuMjYyIDU0Ljg5MjEgMTk1LjUxNCAzOCAxODQuNjc3QzQwLjkxNzcgMTg1LjAyOCA0My44NTAxIDE4NS4yMDMgNDYuNzg5OCAxODUuMjFDNjMuNDE4NiAxODUuMjI1IDc5LjU3MjIgMTc5LjY0NSA5Mi42NTQ1IDE2OS4zNzFDNzYuODUxOSAxNjkuMDcxIDYyLjk5NDUgMTU4Ljc2OCA1OC4xNTM2IDE0My43MjZDNjMuNjg5MiAxNDQuNzk0IDY5LjM5MzEgMTQ0LjU3NCA3NC44MjYzIDE0My4wOUM1Ny41OTc4IDEzOS42MDkgNDUuMjAyOSAxMjQuNDcyIDQ1LjIwMjkgMTA2Ljg5MkM0NS4yMDI5IDEwNi43MzEgNDUuMjAyOSAxMDYuNTc4IDQ1LjIwMjkgMTA2LjQyNEM1MC4zMzY0IDEwOS4yODMgNTYuMDg0MSAxMTAuODcgNjEuOTYzNCAxMTEuMDQ2QzQ1LjczNjcgMTAwLjIwMSA0MC43MzQ5IDc4LjYxNDQgNTAuNTMzOCA2MS43MzY4QzY5LjI4MzQgODQuODA4MSA5Ni45NDcgOTguODMzNyAxMjYuNjQ0IDEwMC4zMThDMTIzLjY2NyA4Ny40OTE5IDEyNy43MzMgNzQuMDUxMyAxMzcuMzI3IDY1LjAzNDhDMTUyLjIwMSA1MS4wNTMxIDE3NS41OTQgNTEuNzY5NyAxODkuNTc2IDY2LjYzNjNDMTk3Ljg0NiA2NS4wMDU2IDIwNS43NzMgNjEuOTcwOCAyMTMuMDI3IDU3LjY3MUMyMTAuMjcxIDY2LjIxOTUgMjA0LjUwMSA3My40ODA5IDE5Ni43OTMgNzguMDk1MkMyMDQuMTEzIDc3LjIzMjMgMjExLjI2NSA3NS4yNzI1IDIxOCA3Mi4yODE2QzIxMy4wNDIgNzkuNzExMiAyMDYuNzk3IDg2LjE4MjkgMTk5LjU3MiA5MS40MTE0WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+CgogICAgICAgIDwvZz4KICAgICAgICAKICA8L3N2Zz4KICA="/>
+  <text x="64" y="39" class="t">X / Twitter</text>
+  <text x="200" y="39" class="a">&#8599;</text>
+</svg>
