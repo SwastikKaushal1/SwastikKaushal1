@@ -1,14 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Swastik Kaushal" />
-
-<br/><br/>
-
-<img src="./stack.svg" width="100%" alt="Tech stack" />
-
-<br/><br/>
-
-<img src="./contrib.svg" width="100%" alt="Contributions in the last year" />
+<img src="./profile.svg" width="100%" alt="Swastik Kaushal" />
 
 <br/><br/>
 
